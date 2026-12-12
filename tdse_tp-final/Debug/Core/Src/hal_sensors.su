@@ -1,0 +1,11 @@
+../Core/Src/hal_sensors.c:61:6:Sensors_Init	32	static
+../Core/Src/hal_sensors.c:109:6:Sensors_ScanInputs10ms	16	static
+../Core/Src/hal_sensors.c:163:6:Sensors_TriggerSampling	16	static
+../Core/Src/hal_sensors.c:177:6:Sensors_ProcessADC	64	static
+../Core/Src/hal_sensors.c:211:6:Sensors_CalibrateCleanAir	16	static
+../Core/Src/hal_sensors.c:220:6:Sensors_ProcessBME280	360	static
+../Core/Src/hal_sensors.c:259:13:Sensors_GetLastCommand	4	static
+../Core/Src/hal_sensors.c:266:6:HAL_ADC_ConvCpltCallback	16	static
+../Core/Src/hal_sensors.c:272:6:HAL_I2C_MemRxCpltCallback	16	static
+../Core/Src/hal_sensors.c:278:6:HAL_I2C_ErrorCallback	16	static
+../Core/Src/hal_sensors.c:284:6:HAL_UART_RxCpltCallback	16	static
