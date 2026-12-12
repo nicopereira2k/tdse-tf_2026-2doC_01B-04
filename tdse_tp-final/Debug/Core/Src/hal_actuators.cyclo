@@ -1,0 +1,9 @@
+../Core/Src/hal_actuators.c:28:17:CalcConfigChecksum	2
+../Core/Src/hal_actuators.c:39:6:Actuators_SetDefaultConfig	1
+../Core/Src/hal_actuators.c:52:6:Actuators_LoadConfigEEPROM	4
+../Core/Src/hal_actuators.c:72:6:Actuators_SaveConfigEEPROM	4
+../Core/Src/hal_actuators.c:97:6:Actuators_Init	2
+../Core/Src/hal_actuators.c:109:6:Actuators_BeepShort	1
+../Core/Src/hal_actuators.c:116:6:Actuators_UpdateIndicators10ms	13
+../Core/Src/hal_actuators.c:176:6:Actuators_SendTelemetry	4
+../Core/Src/hal_actuators.c:197:6:Actuators_SendMessage	4

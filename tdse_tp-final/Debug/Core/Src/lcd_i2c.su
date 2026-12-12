@@ -1,0 +1,8 @@
+../Core/Src/lcd_i2c.c:15:13:LCD_WriteNibble	32	static
+../Core/Src/lcd_i2c.c:28:13:LCD_SendByte	16	static
+../Core/Src/lcd_i2c.c:33:13:LCD_SendCmd	16	static
+../Core/Src/lcd_i2c.c:37:6:LCD_Init	8	static
+../Core/Src/lcd_i2c.c:65:6:LCD_Clear	8	static
+../Core/Src/lcd_i2c.c:70:6:LCD_SetCursor	24	static
+../Core/Src/lcd_i2c.c:75:6:LCD_Print	16	static
+../Core/Src/lcd_i2c.c:81:6:LCD_PrintLine	48	static

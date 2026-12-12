@@ -1,0 +1,4 @@
+../Core/Src/event_queue.c:9:6:EventQueue_Init	1
+../Core/Src/event_queue.c:17:6:EventQueue_Push	6
+../Core/Src/event_queue.c:44:13:EventQueue_Pop	4
+../Core/Src/event_queue.c:61:6:EventQueue_IsEmpty	1

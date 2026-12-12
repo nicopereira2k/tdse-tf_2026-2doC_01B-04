@@ -1,0 +1,7 @@
+../Core/Src/app_fsm.c:21:13:AppFSM_HandleCommand	168	static
+../Core/Src/app_fsm.c:90:13:AppFSM_EvaluateThresholds	16	static
+../Core/Src/app_fsm.c:116:13:AppFSM_UpdateDisplay	96	static
+../Core/Src/app_fsm.c:171:6:AppFSM_Init	8	static
+../Core/Src/app_fsm.c:192:6:AppFSM_Dispatch	104	static
+../Core/Src/app_fsm.c:333:24:AppFSM_GetTelemetry	4	static
+../Core/Src/app_fsm.c:337:21:AppFSM_GetConfig	4	static
